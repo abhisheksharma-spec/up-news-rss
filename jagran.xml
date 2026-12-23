@@ -5,12 +5,18 @@
     <link>https://www.jagran.com/uttar-pradesh</link>
     <description>UP News In Hindi, Latest UP News, Uttar Pradesh Samachar, UP breaking news, UP crime News, Education, UP Weather Update उत्तर प्रदेश की ताजा खबरें, पॉलिटिकल चुनाव की खबरों से सम्बंधित सभी समाचार jagran.com पर.</description>
     <language>hi-IN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:48:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:59:56 +0000</lastBuildDate>
     <item>
       <title>सब्सक्राइब करें</title>
       <link>https://www.jagran.com/subscription/plan?utm_source=header_subscription_btn</link>
       <guid>https://www.jagran.com/subscription/plan?utm_source=header_subscription_btn</guid>
       <description>सब्सक्राइब करें</description>
+    </item>
+    <item>
+      <title>ऐस्ट्रो रिपोर्ट्स</title>
+      <link>https://www.jagran.com/astrology/personalized-kundli-reports</link>
+      <guid>https://www.jagran.com/astrology/personalized-kundli-reports</guid>
+      <description>ऐस्ट्रो रिपोर्ट्स</description>
     </item>
     <item>
       <title>समृद्ध उत्तराखंड</title>
@@ -25,22 +31,28 @@
       <description>गौतम बुद्ध नगर/नोएडा</description>
     </item>
     <item>
-      <title>बिल बकाया होने पर निकाला नया जुगाड़, हापुड़ में चेकिंग में खुला स्मार्ट मीटर बाइपास का 'खेल'</title>
-      <link>https://www.jagran.com/uttar-pradesh/hapur-city-hapur-electricity-theft-smart-meter-bypass-after-bill-default-40474346.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/hapur-city-hapur-electricity-theft-smart-meter-bypass-after-bill-default-40474346.html</guid>
-      <description>बिल बकाया होने पर निकाला नया जुगाड़, हापुड़ में चेकिंग में खुला स्मार्ट मीटर बाइपास का 'खेल'</description>
-    </item>
-    <item>
       <title>महिलाओं के लिए खुशी की रात, अलीगढ़ में सुबह 1.86 लाख खातों में पहुंचेंगे 10-10 हजार रुपये</title>
       <link>https://www.jagran.com/uttar-pradesh/aligarh-city-up-cm-kamal-yojna-aligarh-2-lakhs-women-get-10000-rupees-22-december-1st-instalment-40476543.html</link>
       <guid>https://www.jagran.com/uttar-pradesh/aligarh-city-up-cm-kamal-yojna-aligarh-2-lakhs-women-get-10000-rupees-22-december-1st-instalment-40476543.html</guid>
       <description>महिलाओं के लिए खुशी की रात, अलीगढ़ में सुबह 1.86 लाख खातों में पहुंचेंगे 10-10 हजार रुपये</description>
     </item>
     <item>
-      <title>नया नोएडा' बसाने का प्लान तेज, दादरी से खुर्जा के बीच 355 एकड़ जमीन पर बनेगी नई सिटी; 80 गांवों के किसानों की होगी चांदी</title>
-      <link>https://www.jagran.com/uttar-pradesh/noida-new-noida-land-acquisition-accelerates-registrations-soon-40474697.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/noida-new-noida-land-acquisition-accelerates-registrations-soon-40474697.html</guid>
-      <description>नया नोएडा' बसाने का प्लान तेज, दादरी से खुर्जा के बीच 355 एकड़ जमीन पर बनेगी नई सिटी; 80 गांवों के किसानों की होगी चांदी</description>
+      <title>किसान की बेटी रिया तोमर बनीं भारतीय वायु सेना में फ्लाइंग ऑफिसर, गांव में उत्साह के साथ किया भव्य स्वागत</title>
+      <link>https://www.jagran.com/uttar-pradesh/bagpat-farmers-daughter-riya-tomar-joins-iaf-as-flying-officer-40476049.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/bagpat-farmers-daughter-riya-tomar-joins-iaf-as-flying-officer-40476049.html</guid>
+      <description>किसान की बेटी रिया तोमर बनीं भारतीय वायु सेना में फ्लाइंग ऑफिसर, गांव में उत्साह के साथ किया भव्य स्वागत</description>
+    </item>
+    <item>
+      <title>22 दिसंबर को सीएम कमल योजना की पहली किस्त जारी होने की उम्मीद, बाराबंकी में 33000 महिलाओं को मिलेंगे 10 हजार रुपये</title>
+      <link>https://www.jagran.com/uttar-pradesh/balrampur-cm-kamal-yojana-33170-balrampur-women-get-10k-installment-40476314.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/balrampur-cm-kamal-yojana-33170-balrampur-women-get-10k-installment-40476314.html</guid>
+      <description>22 दिसंबर को सीएम कमल योजना की पहली किस्त जारी होने की उम्मीद, बाराबंकी में 33000 महिलाओं को मिलेंगे 10 हजार रुपये</description>
+    </item>
+    <item>
+      <title>बिल बकाया होने पर निकाला नया जुगाड़, हापुड़ में चेकिंग में खुला स्मार्ट मीटर बाइपास का 'खेल'</title>
+      <link>https://www.jagran.com/uttar-pradesh/hapur-city-hapur-electricity-theft-smart-meter-bypass-after-bill-default-40474346.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/hapur-city-hapur-electricity-theft-smart-meter-bypass-after-bill-default-40474346.html</guid>
+      <description>बिल बकाया होने पर निकाला नया जुगाड़, हापुड़ में चेकिंग में खुला स्मार्ट मीटर बाइपास का 'खेल'</description>
     </item>
     <item>
       <title>शौर्य चक्र विजेता कर्नल विक्रम बहादुर को मिली बड़ी जिम्मेदारी, बाराबंकी का लाल अब सिलीगुड़ी में संभालेगा कमान</title>
@@ -49,70 +61,64 @@
       <description>शौर्य चक्र विजेता कर्नल विक्रम बहादुर को मिली बड़ी जिम्मेदारी, बाराबंकी का लाल अब सिलीगुड़ी में संभालेगा कमान</description>
     </item>
     <item>
-      <title>आधार कार्ड में संशोधन शनिवार-रविवार को भी संभव, बुलंदशहर के डाकघरों में खुले रहेंगे काउंटर</title>
-      <link>https://www.jagran.com/uttar-pradesh/bulandshahr-aadhaar-updates-open-weekends-in-bulandshahr-post-offices-40473647.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/bulandshahr-aadhaar-updates-open-weekends-in-bulandshahr-post-offices-40473647.html</guid>
-      <description>आधार कार्ड में संशोधन शनिवार-रविवार को भी संभव, बुलंदशहर के डाकघरों में खुले रहेंगे काउंटर</description>
+      <title>नया नोएडा' बसाने का प्लान तेज, दादरी से खुर्जा के बीच 355 एकड़ जमीन पर बनेगी नई सिटी; 80 गांवों के किसानों की होगी चांदी</title>
+      <link>https://www.jagran.com/uttar-pradesh/noida-new-noida-land-acquisition-accelerates-registrations-soon-40474697.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/noida-new-noida-land-acquisition-accelerates-registrations-soon-40474697.html</guid>
+      <description>नया नोएडा' बसाने का प्लान तेज, दादरी से खुर्जा के बीच 355 एकड़ जमीन पर बनेगी नई सिटी; 80 गांवों के किसानों की होगी चांदी</description>
     </item>
     <item>
-      <title>सीएम कमल योजना पर रोक लगाने की मांग, इलाहाबाद हाई कोर्ट में जनहित याचिका दायर; क्या रुक जाएंगे आवेदन?</title>
-      <link>https://www.jagran.com/uttar-pradesh/prayagraj-cm-kamal-yojana-challenged-in-allahabad-high-court-pil-40473736.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/prayagraj-cm-kamal-yojana-challenged-in-allahabad-high-court-pil-40473736.html</guid>
-      <description>सीएम कमल योजना पर रोक लगाने की मांग, इलाहाबाद हाई कोर्ट में जनहित याचिका दायर; क्या रुक जाएंगे आवेदन?</description>
+      <title>सीएम कमल योजना के लाभ को अब तक 4.75 लाख महिलाओं ने किए आवेदन</title>
+      <link>https://www.jagran.com/uttar-pradesh/azamgarh-five-lakh-women-have-applied-so-far-to-avail-the-benefits-of-the-cm-kamal-yojana-40476003.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/azamgarh-five-lakh-women-have-applied-so-far-to-avail-the-benefits-of-the-cm-kamal-yojana-40476003.html</guid>
+      <description>सीएम कमल योजना के लाभ को अब तक 4.75 लाख महिलाओं ने किए आवेदन</description>
     </item>
     <item>
-      <title>इतिहास के पन्नों में चारबाग स्टेशन, जहां गांधी-नेहरू की हुई थी पहली मुलाकात; आज पूरे हुए 100 साल</title>
-      <link>https://www.jagran.com/uttar-pradesh/lucknow-city-charbagh-railway-station-a-living-document-of-indias-freedom-struggle-40473780.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/lucknow-city-charbagh-railway-station-a-living-document-of-indias-freedom-struggle-40473780.html</guid>
-      <description>इतिहास के पन्नों में चारबाग स्टेशन, जहां गांधी-नेहरू की हुई थी पहली मुलाकात; आज पूरे हुए 100 साल</description>
+      <title>रात 2:30 बजे फोन पर बजी घंटी और खुशी से झूम उठा परिवार, OTP मिलते ही शिवलली बनीं सीएम कमल योजना की हकदार</title>
+      <link>https://www.jagran.com/uttar-pradesh/barabanki-cm-kamal-yojana-barabanki-women-register-overnight-for-benefits-40475227.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/barabanki-cm-kamal-yojana-barabanki-women-register-overnight-for-benefits-40475227.html</guid>
+      <description>रात 2:30 बजे फोन पर बजी घंटी और खुशी से झूम उठा परिवार, OTP मिलते ही शिवलली बनीं सीएम कमल योजना की हकदार</description>
     </item>
     <item>
-      <title>बसपा ने तीसरी ल‍िस्‍ट जारी की, आजमगढ़, जौनपुर, गाजीपुर, मीरजापुर और वाराणसी के उम्‍मीदवार शाम‍िल</title>
-      <link>https://www.jagran.com/uttar-pradesh/varanasi-city-bsp-releases-third-list-includes-candidates-from-azamgarh-jaunpur-ghazipur-mirzapur-and-varanasi-40472856.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/varanasi-city-bsp-releases-third-list-includes-candidates-from-azamgarh-jaunpur-ghazipur-mirzapur-and-varanasi-40472856.html</guid>
-      <description>बसपा ने तीसरी ल‍िस्‍ट जारी की, आजमगढ़, जौनपुर, गाजीपुर, मीरजापुर और वाराणसी के उम्‍मीदवार शाम‍िल</description>
+      <title>Amit Shah Ayodhya Visit LIVE: राम मंदिर बनने के बाद पहली बार अयोध्या पहुंचे अमित शाह, रामलला के करेंगे दर्शन</title>
+      <link>https://www.jagran.com/uttar-pradesh/ayodhya-amit-shah-ayodhya-visit-live-ram-lalla-darshan-hutatma-smarak-inauguration-hutatmeshwar-mahadev-abhishek-kuber-tila-updates-lb-30000895.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/ayodhya-amit-shah-ayodhya-visit-live-ram-lalla-darshan-hutatma-smarak-inauguration-hutatmeshwar-mahadev-abhishek-kuber-tila-updates-lb-30000895.html</guid>
+      <description>Amit Shah Ayodhya Visit LIVE: राम मंदिर बनने के बाद पहली बार अयोध्या पहुंचे अमित शाह, रामलला के करेंगे दर्शन</description>
     </item>
     <item>
-      <title>राम मंदिर से सपा के अतीत पर प्रहार करेंगे अमित शाह, अयाेध्या से भाजपा साधेगी 2027 का सियासी लक्ष्य</title>
-      <link>https://www.jagran.com/uttar-pradesh/ayodhya-amit-shah-in-ayodhya-targeting-sps-past-from-ram-mandir-40477975.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/ayodhya-amit-shah-in-ayodhya-targeting-sps-past-from-ram-mandir-40477975.html</guid>
-      <description>राम मंदिर से सपा के अतीत पर प्रहार करेंगे अमित शाह, अयाेध्या से भाजपा साधेगी 2027 का सियासी लक्ष्य</description>
+      <title>प्रधानमंत्री नरेन्‍द्र मोदी का अगला वाराणसी का दौरा भी तय हो गया, जनवरी में तारीख लगभग फाइनल</title>
+      <link>https://www.jagran.com/uttar-pradesh/varanasi-city-prime-minister-narendra-modi-next-visit-to-varanasi-has-also-been-set-the-date-is-all-but-finalized-for-january-40478297.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/varanasi-city-prime-minister-narendra-modi-next-visit-to-varanasi-has-also-been-set-the-date-is-all-but-finalized-for-january-40478297.html</guid>
+      <description>प्रधानमंत्री नरेन्‍द्र मोदी का अगला वाराणसी का दौरा भी तय हो गया, जनवरी में तारीख लगभग फाइनल</description>
     </item>
     <item>
-      <title>कुत्ते की मौजूदगी के बीच जारी रहा मुकाबला, सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में नितिन ने धनुष को हराया</title>
-      <link>https://www.jagran.com/uttar-pradesh/varanasi-city-nitin-wins-senior-national-wrestling-amidst-dog-incident-40477989.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/varanasi-city-nitin-wins-senior-national-wrestling-amidst-dog-incident-40477989.html</guid>
-      <description>कुत्ते की मौजूदगी के बीच जारी रहा मुकाबला, सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में नितिन ने धनुष को हराया</description>
+      <title>कानपुर में जहरीला पदार्थ खाने से प्रेमिका की मौत, प्रेमी की हालत नाजुक</title>
+      <link>https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-girlfriend-dies-after-consuming-poison-boyfriend-critical-40478307.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-girlfriend-dies-after-consuming-poison-boyfriend-critical-40478307.html</guid>
+      <description>कानपुर में जहरीला पदार्थ खाने से प्रेमिका की मौत, प्रेमी की हालत नाजुक</description>
     </item>
     <item>
-      <title>एमएलसी चुनाव में महिलाओं को वरीयता देगी भाजपा, जिताऊ फैक्टर से ज्यादा संगठनात्मक अनुभव को तवज्जो</title>
-      <link>https://www.jagran.com/uttar-pradesh/lucknow-city-bjp-to-prioritize-women-experience-in-up-mlc-elections-40477977.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/lucknow-city-bjp-to-prioritize-women-experience-in-up-mlc-elections-40477977.html</guid>
-      <description>एमएलसी चुनाव में महिलाओं को वरीयता देगी भाजपा, जिताऊ फैक्टर से ज्यादा संगठनात्मक अनुभव को तवज्जो</description>
+      <title>राष्ट्रपति द्रौपदी मुर्मु आ रहीं बनारस, मीरजापुर के व‍िंध्‍यवास‍िनी दरबार में भी लगाएंगी हाज‍िरी</title>
+      <link>https://www.jagran.com/uttar-pradesh/varanasi-city-president-murmu-to-visit-vindhyachal-temple-on-dec-24-40478308.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/varanasi-city-president-murmu-to-visit-vindhyachal-temple-on-dec-24-40478308.html</guid>
+      <description>राष्ट्रपति द्रौपदी मुर्मु आ रहीं बनारस, मीरजापुर के व‍िंध्‍यवास‍िनी दरबार में भी लगाएंगी हाज‍िरी</description>
     </item>
     <item>
-      <title>अखिलेश यादव के आरोपों पर चुनाव आयोग का पलटवार: एक भी फॉर्म-6 फर्जी नहीं, सभी शिकायतों की जांच जारी</title>
-      <link>https://www.jagran.com/uttar-pradesh/lucknow-city-up-election-commission-rejects-akhilesh-yadavs-fake-form-6-claims-40477972.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/lucknow-city-up-election-commission-rejects-akhilesh-yadavs-fake-form-6-claims-40477972.html</guid>
-      <description>अखिलेश यादव के आरोपों पर चुनाव आयोग का पलटवार: एक भी फॉर्म-6 फर्जी नहीं, सभी शिकायतों की जांच जारी</description>
+      <title>मथुरा: एटीएम काटने की फिराक में घूम रहे दो शातिर बदमाश मुठभेड़ में गिरफ्तार, एक घायल</title>
+      <link>https://www.jagran.com/uttar-pradesh/mathura-mathura-kosikalan-atm-cutter-gang-police-encounter-two-criminals-arrest-40478323.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/mathura-mathura-kosikalan-atm-cutter-gang-police-encounter-two-criminals-arrest-40478323.html</guid>
+      <description>मथुरा: एटीएम काटने की फिराक में घूम रहे दो शातिर बदमाश मुठभेड़ में गिरफ्तार, एक घायल</description>
     </item>
     <item>
-      <title>सपा ने डिंपल यादव को उत्तराखंड का प्रदेश प्रभारी बनाया, टीम में इकरा हसन और सोनम बगवाड़ी भी शामिल</title>
-      <link>https://www.jagran.com/uttar-pradesh/lucknow-city-dimple-yadav-appointed-sp-uttarakhand-state-incharge-40477801.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/lucknow-city-dimple-yadav-appointed-sp-uttarakhand-state-incharge-40477801.html</guid>
-      <description>सपा ने डिंपल यादव को उत्तराखंड का प्रदेश प्रभारी बनाया, टीम में इकरा हसन और सोनम बगवाड़ी भी शामिल</description>
+      <title>बरेली: दुल्हन के घर दावत खाने गया परिवार, इधर चोरों ने अलीगढ़ के ताले छोड़ कुंडा ही तोड़ डाला; लाखों के जेवर साफ</title>
+      <link>https://www.jagran.com/uttar-pradesh/bareilly-city-bareilly-theft-family-attends-bride-dinner-thieves-break-latch-steal-jewellery-40478303.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/bareilly-city-bareilly-theft-family-attends-bride-dinner-thieves-break-latch-steal-jewellery-40478303.html</guid>
+      <description>बरेली: दुल्हन के घर दावत खाने गया परिवार, इधर चोरों ने अलीगढ़ के ताले छोड़ कुंडा ही तोड़ डाला; लाखों के जेवर साफ</description>
     </item>
     <item>
-      <title>लखनऊ में हनुमंत कथा में बोले धीरेंद्र शास्त्री- सुख पाने के लिए जीवन में भक्ति रूपी कमल खिलाने की जरूरत</title>
-      <link>https://www.jagran.com/uttar-pradesh/lucknow-city-bageshwar-dham-lucknow-dhirendra-shastris-spiritual-message-40478009.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/lucknow-city-bageshwar-dham-lucknow-dhirendra-shastris-spiritual-message-40478009.html</guid>
-      <description>लखनऊ में हनुमंत कथा में बोले धीरेंद्र शास्त्री- सुख पाने के लिए जीवन में भक्ति रूपी कमल खिलाने की जरूरत</description>
-    </item>
-    <item>
-      <title>राज्य मानवाधिकार आयोग के चेयरमैन व एक सदस्य की नियुक्ति एक माह में करें: इलाहाबाद हाई कोर्ट</title>
-      <link>https://www.jagran.com/uttar-pradesh/lucknow-city-up-shrc-high-court-orders-chairman-member-appointment-in-1-month-40478029.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/lucknow-city-up-shrc-high-court-orders-chairman-member-appointment-in-1-month-40478029.html</guid>
-      <description>राज्य मानवाधिकार आयोग के चेयरमैन व एक सदस्य की नियुक्ति एक माह में करें: इलाहाबाद हाई कोर्ट</description>
+      <title>बीएचयू में अब बच्चों की 18 तरह की बीमारियों का होगा निश्शुल्क आपरेशन, राष्ट्रीय स्वास्थ्य मिशन ने दी अनुमति</title>
+      <link>https://www.jagran.com/uttar-pradesh/varanasi-city-bhu-offers-free-treatment-for-18-child-diseases-in-varanasi-40478320.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/varanasi-city-bhu-offers-free-treatment-for-18-child-diseases-in-varanasi-40478320.html</guid>
+      <description>बीएचयू में अब बच्चों की 18 तरह की बीमारियों का होगा निश्शुल्क आपरेशन, राष्ट्रीय स्वास्थ्य मिशन ने दी अनुमति</description>
     </item>
     <item>
       <title>को Google न्यूज़ पर फॉलो करें Follow us</title>
@@ -151,6 +157,12 @@
       <description>विचार: किताबी बात साबित होती जा रही सादगी</description>
     </item>
     <item>
+      <title>चीन पर निर्भरता घटेगी, IIT कानपुर में तैयार होगा सैन्य ड्रोन पुर्जों का हब</title>
+      <link>https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-military-drone-hub-to-boost-indias-selfreliance-40478174.html</link>
+      <guid>https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-military-drone-hub-to-boost-indias-selfreliance-40478174.html</guid>
+      <description>चीन पर निर्भरता घटेगी, IIT कानपुर में तैयार होगा सैन्य ड्रोन पुर्जों का हब</description>
+    </item>
+    <item>
       <title>CM Kamal Yojana की पहली किस्त के बाद अब दूसरे 10 हजार की बारी, जानें कब और किन शर्तों पर आएगी दूसरी किस्त</title>
       <link>https://www.jagran.com/uttar-pradesh/kanpur-city-cm-kamal-yojana-2nd-installment-after-first-payout-timeline-and-eligibility-conditions-40477966.html</link>
       <guid>https://www.jagran.com/uttar-pradesh/kanpur-city-cm-kamal-yojana-2nd-installment-after-first-payout-timeline-and-eligibility-conditions-40477966.html</guid>
@@ -173,18 +185,6 @@
       <link>https://www.jagran.com/uttar-pradesh/kanpur-city-train-schedules-in-kanpur-affected-by-fog-delhi-route-most-severely-impacted-40477593.html</link>
       <guid>https://www.jagran.com/uttar-pradesh/kanpur-city-train-schedules-in-kanpur-affected-by-fog-delhi-route-most-severely-impacted-40477593.html</guid>
       <description>कानपुर में कोहरे से ट्रेनों की रफ्तार धीमी, वंदेभारत, तेजस सहित कई ट्रेनें लेट</description>
-    </item>
-    <item>
-      <title>पिता की वेदना...काश भूखे पेट स्कूल जाने से रोक लेता लाडली को, बस्ता बाइक में फंसा, 30 मीटर घसीटने से 6 साल की बेटी की मौत</title>
-      <link>https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-accident-six-year-old-student-dies-after-after-being-dragged-30-meters-by-bike-in-sachendi-40477594.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-accident-six-year-old-student-dies-after-after-being-dragged-30-meters-by-bike-in-sachendi-40477594.html</guid>
-      <description>पिता की वेदना...काश भूखे पेट स्कूल जाने से रोक लेता लाडली को, बस्ता बाइक में फंसा, 30 मीटर घसीटने से 6 साल की बेटी की मौत</description>
-    </item>
-    <item>
-      <title>गोरखपुर में गैस सिलिंडर धमाका दो मकान ध्वस्त दो महिलाएं झुलसीं, खाना बनाते समय हुआ विस्फोट</title>
-      <link>https://www.jagran.com/uttar-pradesh/gorakhpur-city-gorakhpur-gas-cylinder-blast-2-houses-damaged-2-women-burned-40477944.html</link>
-      <guid>https://www.jagran.com/uttar-pradesh/gorakhpur-city-gorakhpur-gas-cylinder-blast-2-houses-damaged-2-women-burned-40477944.html</guid>
-      <description>गोरखपुर में गैस सिलिंडर धमाका दो मकान ध्वस्त दो महिलाएं झुलसीं, खाना बनाते समय हुआ विस्फोट</description>
     </item>
   </channel>
 </rss>
